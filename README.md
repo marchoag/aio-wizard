@@ -1,6 +1,6 @@
 # AIO-Wizard
 
-**The AI Optimization template that gets sites quoted by ChatGPT, Claude, Perplexity, and Gemini.** Battle-tested on three live sites. MIT licensed.
+**The AI Optimization template that gets sites quoted by ChatGPT, Claude, Perplexity, and Gemini.** Battle-tested on two live sites. MIT licensed.
 
 ---
 
@@ -25,9 +25,9 @@ A complete AIO (AI Optimization) template repo with:
 2. Segmented `llms-*.txt` files — `llms.txt`, `llms-full.txt`, plus one or more topical segments — each cross-linking the others so AI assistants can pull exactly the slice they need.
 3. A JSON-LD stack (Organization, WebSite, BreadcrumbList, FAQPage with Speakable, Service + OfferCatalog + Offer) where the **FAQPage questions match the llms.txt Quick Answer questions verbatim**. That triple match — llms.txt ↔ FAQPage ↔ visible HTML — is the part most "AIO checklists" miss.
 4. **`APPLY.md`** — a structured Claude Code prompt that walks you through positioning, audience, top user questions, pricing, and entity links, then fills the templates and writes them into your codebase at the right paths for your framework.
-5. A **fully-runnable Next.js App Router reference example** at `examples/nextjs/` that mirrors how the three validation sites are built.
+5. A **fully-runnable Next.js App Router reference example** at `examples/nextjs/` that mirrors how the validation sites are built.
 
-Framework-agnostic at the core. Next.js reference because that's what all three validation sites use.
+Framework-agnostic at the core. Next.js reference because that's what both validation sites use.
 
 ## Quick start
 
