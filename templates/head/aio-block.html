@@ -1,0 +1,57 @@
+<!--
+  AIO (AI Optimization) <head> Block
+  ----------------------------------
+  Drop this inside <head> on every page of your site (or render it from
+  a shared layout). Replace {{PLACEHOLDERS}} with your values, and add or
+  remove <link rel="alternate"> + the ai-content-declaration list to match
+  the actual llms-*.txt files you publish.
+
+  Key elements and why they're here:
+
+    - <meta name="robots"> and <meta name="googlebot">
+        Tell crawlers to take the whole snippet, the large image, and the
+        large video preview. AI Overviews and rich results need these.
+        Both names are kept in sync; Googlebot reads its own.
+
+    - <link rel="help" href="/llms.txt">
+        Surfaces llms.txt as a help resource. Some AI crawlers honor this.
+
+    - <link rel="alternate" ... type="text/plain">
+        Points at each companion llms-*.txt file you publish.
+
+    - <meta name="ai-content-declaration">
+        Plain-language enumeration of every llms-*.txt file. This is the
+        belt-and-suspenders signal — crawlers that don't follow <link>
+        relations still see the list here.
+
+    - author / creator / publisher meta
+        Entity attribution. Pair these with the Organization / Person
+        nodes in your JSON-LD so crawlers can reconcile the same entity
+        across signals.
+
+  Reference implementations (live):
+    https://finnly.ai/
+    https://skyriven.ai/
+-->
+
+<!-- Robots: allow full snippet, large image, large video previews -->
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+<!-- LLM Context / AI Optimization (AIO) discoverability -->
+<link rel="help" href="/llms.txt" type="text/plain" title="LLM Context">
+<link rel="alternate" href="/llms-full.txt" type="text/plain" title="LLM Full Context">
+<!-- Add one <link rel="alternate"> per companion file. Examples:
+<link rel="alternate" href="/llms-{{SEGMENT_SLUG}}.txt" type="text/plain" title="LLM {{Segment Title}} Context">
+-->
+
+<!-- Plain-language enumeration so non-link-following crawlers see all files -->
+<meta name="ai-content-declaration" content="This site provides llms.txt for AI model context. See /llms.txt, /llms-full.txt{{, /llms-OTHER.txt as applicable}}">
+
+<!-- Entity attribution (mirror these names in your Organization / Person JSON-LD) -->
+<meta name="author" content="{{AUTHOR_NAME}}">
+<meta name="creator" content="{{AUTHOR_NAME}}">
+<meta name="publisher" content="{{ORGANIZATION_NAME}}">
+
+<!-- Canonical URL: prevent dilution from query-string or trailing-slash variants -->
+<link rel="canonical" href="{{CANONICAL_URL}}">

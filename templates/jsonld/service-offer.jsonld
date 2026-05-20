@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "{{SITE_URL}}/#service",
+  "name": "{{SERVICE_NAME}}",
+  "serviceType": "{{SERVICE_TYPE — e.g. Fractional General Counsel | Vibe Coding Mentorship}}",
+  "description": "{{ONE_OR_TWO_SENTENCE_SERVICE_DESCRIPTION}}",
+  "provider": {
+    "@id": "{{SITE_URL}}/#organization"
+  },
+  "areaServed": [
+    { "@type": "State", "name": "{{STATE}}" },
+    { "@type": "Country", "name": "{{COUNTRY}}" }
+  ],
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "{{TARGET_AUDIENCE — e.g. AI-era startups (bootstrapped through Series A+)}}"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "@id": "{{SITE_URL}}/#pricing",
+    "name": "{{OFFER_CATALOG_NAME — e.g. Subscription Pricing}}",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "@id": "{{SITE_URL}}/#offer-tier-1",
+        "name": "{{TIER_1_NAME}}",
+        "description": "{{What's included in this tier.}}",
+        "price": "{{PRICE_1 — number only, no $}}",
+        "priceCurrency": "USD",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "{{PRICE_1}}",
+          "priceCurrency": "USD",
+          "unitText": "MONTH",
+          "billingDuration": "P1M"
+        },
+        "eligibleCustomerType": "{{e.g. Bootstrapped startup}}",
+        "availability": "https://schema.org/InStock",
+        "url": "{{CONTACT_OR_SIGNUP_URL}}"
+      },
+      {
+        "@type": "Offer",
+        "@id": "{{SITE_URL}}/#offer-from-min",
+        "name": "{{OFFER_NAME}}",
+        "description": "{{Description; mention that pricing scales with complexity if applicable.}}",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "{{MIN_PRICE}}",
+          "priceCurrency": "USD"
+        },
+        "eligibleCustomerType": "{{e.g. Solo founder}}",
+        "availability": "https://schema.org/InStock",
+        "url": "{{CONTACT_OR_SIGNUP_URL}}"
+      },
+      {
+        "@type": "Offer",
+        "@id": "{{SITE_URL}}/#offer-fixed",
+        "name": "{{OFFER_NAME}}",
+        "description": "{{Description, including turnaround if relevant.}}",
+        "price": "{{FIXED_PRICE}}",
+        "priceCurrency": "USD",
+        "eligibleCustomerType": "{{e.g. Early-stage team}}",
+        "availability": "https://schema.org/InStock",
+        "url": "{{CONTACT_OR_SIGNUP_URL}}"
+      }
+    ]
+  }
+}

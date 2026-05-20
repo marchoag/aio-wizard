@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "{{SITE_URL}}/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "{{VERBATIM_QUESTION_1 — identical to llms.txt Quick Answer Q1}}",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "{{Answer text — concise, quotable, 1–3 sentences. Lead with the answer. AI Overviews quote this directly.}}"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "{{VERBATIM_QUESTION_2}}",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "{{Answer.}}"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "{{VERBATIM_QUESTION_3}}",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "{{Answer.}}"
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "#hero-headline",
+      "#hero-subtitle",
+      "#home-faq-quick-answer"
+    ]
+  }
+}

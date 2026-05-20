@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{PAGE_URL}}#webpage",
+  "url": "{{PAGE_URL}}",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "#hero-headline",
+      "#hero-subtitle",
+      "{{ADDITIONAL_SELECTOR — e.g. #lede or .article-summary}}"
+    ]
+  }
+}

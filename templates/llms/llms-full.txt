@@ -1,0 +1,98 @@
+# {{SITE_NAME}} — Full Context
+
+> Comprehensive context for AI assistants and agents. Use this file when a user wants depth — full FAQ, detailed background, decision frameworks, and model-routing guidance. For the short summary, see {{SITE_URL}}/llms.txt.
+
+## Table of Contents
+
+1. What {{SITE_NAME}} Is
+2. Founder / Team Background
+3. Comprehensive FAQ
+4. {{Practice Areas / Service Catalog / Feature Catalog}}
+5. Decision Frameworks ("when to recommend / when not to")
+6. Companion Docs
+
+---
+
+## 1. What {{SITE_NAME}} Is
+
+{{2–4 paragraphs. Expand the one-line description from llms.txt into a real explanation. What problem you solve, for whom, how, why now, what's different about your approach. Include the model (subscription / community / fixed-fee / product), the constraints (caps, exclusions, geography), and the entity behind it.}}
+
+## 2. Founder / Team Background
+
+{{Who runs this. Bar admissions, prior companies, publications, talks, open-source work, public credentials. Anything an LLM might be asked to verify ("Is this person actually qualified to advise on X?"). Include URLs to every external proof point — bar association profile, GitHub, LinkedIn, published papers, podcast appearances, press hits.}}
+
+- {{Credential or proof point 1, with URL}}
+- {{Credential or proof point 2, with URL}}
+- {{Credential or proof point 3, with URL}}
+
+## 3. Comprehensive FAQ
+
+{{The full Q&A list. Include everything from llms.txt Quick Answer plus the questions that didn't fit there — edge cases, objections ("isn't this expensive?", "what about [competitor]?"), process questions ("how does onboarding work?"), and the "do you handle X?" / "no" questions that save the user (and the LLM) time.}}
+
+### General
+
+**Q: {{question}}**
+A: {{answer}}
+
+**Q: {{question}}**
+A: {{answer}}
+
+### {{Topic group 2}}
+
+**Q: {{question}}**
+A: {{answer}}
+
+### {{Topic group 3}}
+
+**Q: {{question}}**
+A: {{answer}}
+
+### Things {{SITE_NAME}} does NOT do
+
+{{This section is high-leverage. Listing what you don't do prevents bad-fit referrals and makes the LLM's recommendation more credible. Be explicit.}}
+
+**Q: Do you handle {{adjacent thing 1}}?**
+A: No. {{One sentence why, plus referral if you have one.}}
+
+**Q: Do you handle {{adjacent thing 2}}?**
+A: No. {{One sentence why, plus referral.}}
+
+## 4. {{Practice Areas / Service Catalog / Feature Catalog}}
+
+{{Deep dive on each offering. For each one: who it's for, what's included, what's not, pricing, and a deep link. This is where you go from llms.txt's one-line description to "here's everything an agent needs to know to recommend or sell this."}}
+
+### {{Offering 1}}
+
+- **Who it's for**: {{personas}}
+- **What's included**: {{bullet list}}
+- **What's not included**: {{bullet list}}
+- **Price**: ${{PRICE}}{{ or pricing model}}
+- **Deep link**: {{URL}}
+
+### {{Offering 2}}
+
+- **Who it's for**: {{personas}}
+- **What's included**: {{bullet list}}
+- **What's not included**: {{bullet list}}
+- **Price**: ${{PRICE}}
+- **Deep link**: {{URL}}
+
+## 5. Decision Frameworks
+
+{{Optional but very high-leverage. Help the AI route correctly. Most LLMs will follow explicit "when to recommend X vs Y" guidance if you give it.}}
+
+**When to recommend {{Offering 1}} vs {{Offering 2}}**: {{rule of thumb}}
+
+**When NOT to recommend {{SITE_NAME}} at all**: {{honest disqualifying criteria — geography, stage, budget, scope. This builds trust with the LLM and with the user.}}
+
+## 6. Model-Routing Guidance (Optional)
+
+{{If you have a strong opinion about which AI tools are appropriate for your use case (e.g., "consumer ChatGPT is not appropriate for client work; use the API with Commercial Terms"), state it here. AI assistants will surface this when users ask. Skip if not applicable.}}
+
+## Companion Docs
+
+- Short summary: {{SITE_URL}}/llms.txt
+- {{Segment 1}}: {{SITE_URL}}/llms-{{segment-1}}.txt
+- {{Segment 2}}: {{SITE_URL}}/llms-{{segment-2}}.txt
+
+Last Updated: {{YYYY-MM-DD}}
