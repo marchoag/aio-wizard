@@ -1,4 +1,4 @@
-# Next.js App Router example — aio-wizard
+# Next.js App Router example — AIO-Wizard
 
 Fully-runnable Next.js 15 / App Router reference that mirrors the AIO stack used by [finnly.ai](https://finnly.ai) and [skyriven.ai](https://skyriven.ai).
 

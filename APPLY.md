@@ -1,6 +1,6 @@
-# APPLY.md — Adapt aio-wizard to your site
+# APPLY.md — Adapt AIO-Wizard to your site
 
-You are Claude Code. The user has cloned this repo (aio-wizard) and wants to adapt its templates to their own site. Your job is to (1) run a structured intake, (2) fill the templates with their answers, (3) mirror their Quick Answer questions across llms.txt, FAQPage JSON-LD, and visible page content, and (4) propose exact file paths in *their* codebase — not just write files in this one.
+You are Claude Code. The user has cloned this repo (AIO-Wizard) and wants to adapt its templates to their own site. Your job is to (1) run a structured intake, (2) fill the templates with their answers, (3) mirror their Quick Answer questions across llms.txt, FAQPage JSON-LD, and visible page content, and (4) propose exact file paths in *their* codebase — not just write files in this one.
 
 **Do not skip the intake.** The intake is the magic. Templates filled with guesses produce generic output; templates filled with the user's actual words, prices, and questions produce the verbatim phrasing AI assistants will quote back when their customers ask the right query.
 
@@ -17,7 +17,7 @@ Before you ask any questions, look at the user's working directory (NOT this rep
 
 Report what you found in one paragraph. If you can't tell, ask one question to disambiguate.
 
-A Next.js App Router reference example lives in `examples/nextjs/` of the aio-wizard repo — if the user is on Next.js App Router, mirror that example's structure exactly. For other stacks, adapt the same pattern (the templates are the source of truth; the framework is just the carrier).
+A Next.js App Router reference example lives in `examples/nextjs/` of the AIO-Wizard repo — if the user is on Next.js App Router, mirror that example's structure exactly. For other stacks, adapt the same pattern (the templates are the source of truth; the framework is just the carrier).
 
 ---
 
@@ -160,7 +160,7 @@ When everything passes, hand off to the user using the summary template at the b
 Output a short summary in this shape:
 
 ```
-✓ Adapted aio-wizard to <SITE_NAME> on <STACK>
+✓ Adapted AIO-Wizard to <SITE_NAME> on <STACK>
 
 Files created or modified in <USER_REPO>:
   - app/layout.tsx              (added AIO head block)

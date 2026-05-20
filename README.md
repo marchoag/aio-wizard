@@ -1,4 +1,4 @@
-# aio-wizard
+# AIO-Wizard
 
 **The AI Optimization template that gets sites quoted by ChatGPT, Claude, Perplexity, and Gemini.** Battle-tested on three live sites. MIT licensed.
 
@@ -35,10 +35,10 @@ Framework-agnostic at the core. Next.js reference because that's what all three 
 
 ```bash
 cd ~/your-site
-git clone https://github.com/marchoag/aio-wizard.git ~/aio-wizard-reference
+git clone https://github.com/marchoag/AIO-Wizard.git ~/AIO-Wizard
 
 # In Claude Code, paste:
-# "Read ~/aio-wizard-reference/APPLY.md and walk me through the intake."
+# "Read ~/AIO-Wizard/APPLY.md and walk me through the intake."
 ```
 
 Claude Code will detect your framework, run the structured intake, and produce the head block, llms-*.txt files, JSON-LD, and visible FAQ markup at the right paths in your project.
@@ -102,7 +102,7 @@ Most "AIO checklists" describe one or two of these layers. The triple match is t
 ## Repo tour
 
 ```
-aio-wizard/
+AIO-Wizard/
 ├── README.md                                   # You are here
 ├── APPLY.md                                    # Claude Code intake prompt
 ├── LICENSE                                     # MIT
